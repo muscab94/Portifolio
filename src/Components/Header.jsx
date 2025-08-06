@@ -7,7 +7,7 @@ function Header() {
 
   return (
     <div>
-      <div className="fixed top-0 left-0 w-full flex justify-between items-center px-6 md:px-16 pt-3 bg-gray-95 sm:h-20  z-50 shadow-md">
+      <div className="fixed top-0 left-0 w-full flex justify-between items-center px-6 md:px-16 pt-3 bg-gray-100 sm:h-20  z-50 shadow-md">
         <h1 className="text-xl md:text-3xl font-semibold text-cyan-500">
           MUscab Hassan
         </h1>

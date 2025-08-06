@@ -43,6 +43,19 @@ function Footer() {
         </div>
       </div>
 
+      {/* Icons */}
+      <div className="flex justify-center gap-6 mt-8 text-2xl">
+        <a href="https://wa.me/252619150294" target="_blank" rel="noopener noreferrer" className="hover:text-teal-400">
+          <i className="fab fa-whatsapp"></i>
+        </a>
+        <a href="mailto:muscabhasan10@gmail.com" className="hover:text-teal-400">
+          <i className="fas fa-envelope"></i>
+        </a>
+        <a href="https://github.com/muscab94" target="_blank" rel="noopener noreferrer" className="hover:text-teal-400">
+          <i className="fab fa-github"></i>
+        </a>
+      </div>
+
       {/* Bottom bar */}
       <div className="text-center text-gray-500 text-sm mt-8 border-t border-gray-700 pt-4">
         &copy; 2025 Muscab Hassan. All rights reserved.
@@ -52,4 +65,5 @@ function Footer() {
 }
 
 export default Footer;
+
 
